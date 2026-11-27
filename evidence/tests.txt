@@ -1,0 +1,39 @@
+test_balanced_overlap (tests.test_core.AnalyzerTests.test_balanced_overlap) ... ok
+test_cache_invalidation (tests.test_core.AnalyzerTests.test_cache_invalidation) ... ok
+test_concentrated_overlap (tests.test_core.AnalyzerTests.test_concentrated_overlap) ... ok
+test_decompression_limits (tests.test_core.AnalyzerTests.test_decompression_limits) ... ok
+test_exact_catalog (tests.test_core.AnalyzerTests.test_exact_catalog) ... ok
+test_file_hash_binding_and_mpq (tests.test_core.AnalyzerTests.test_file_hash_binding_and_mpq) ... ok
+test_malformed_not_clean (tests.test_core.AnalyzerTests.test_malformed_not_clean) ... ok
+test_normal_geometry (tests.test_core.AnalyzerTests.test_normal_geometry) ... ok
+test_chat_and_identity_never_forwarded (tests.test_core.EventTests.test_chat_and_identity_never_forwarded) ... ok
+test_enter_player_and_observer (tests.test_core.EventTests.test_enter_player_and_observer) ... ok
+test_host_observer_move_does_not_adopt_previous_occupant (tests.test_core.EventTests.test_host_observer_move_does_not_adopt_previous_occupant) ... ok
+test_invalid_local_seat (tests.test_core.EventTests.test_invalid_local_seat) ... ok
+test_list_preview_no_alert (tests.test_core.EventTests.test_list_preview_no_alert) ... ok
+test_local_participant_never_becomes_host_from_name (tests.test_core.EventTests.test_local_participant_never_becomes_host_from_name) ... ok
+test_old_connection_cannot_close_new (tests.test_core.EventTests.test_old_connection_cannot_close_new) ... ok
+test_reorder_dedupe_and_movement (tests.test_core.EventTests.test_reorder_dedupe_and_movement) ... ok
+test_room_metadata_allowlist_and_late_arrival (tests.test_core.EventTests.test_room_metadata_allowlist_and_late_arrival) ... ok
+test_self_host_name_with_empty_creator_in_both_orders (tests.test_core.EventTests.test_self_host_name_with_empty_creator_in_both_orders) ... ok
+test_ipc_rejects_extra_data (tests.test_core.TransportTests.test_ipc_rejects_extra_data) ... ok
+test_narrow_filter (tests.test_core.TransportTests.test_narrow_filter) ... ok
+test_tcp_fragmentation_retransmit (tests.test_core.TransportTests.test_tcp_fragmentation_retransmit) ... ok
+test_capture_always_copy_and_read_only (tests.test_integration.IntegrationTests.test_capture_always_copy_and_read_only) ... ok
+test_known_map_filename_enrichment_without_analysis (tests.test_integration.IntegrationTests.test_known_map_filename_enrichment_without_analysis) ... ok
+test_local_named_pipe_json_roundtrip (tests.test_integration.IntegrationTests.test_local_named_pipe_json_roundtrip) ... ok
+test_real_parser_child_normal_privilege (tests.test_integration.IntegrationTests.test_real_parser_child_normal_privilege) ... ok
+test_rescan_does_not_starve_old_maps (tests.test_integration.IntegrationTests.test_rescan_does_not_starve_old_maps) ... ok
+test_service_known_map_no_local_file_required (tests.test_integration.IntegrationTests.test_service_known_map_no_local_file_required) ... ok
+test_alert_once_per_visit (tests.test_ui.UITests.test_alert_once_per_visit) ... ok
+test_history_keeps_details_after_room_change (tests.test_ui.UITests.test_history_keeps_details_after_room_change) ... ok
+test_metadata_enrichment_no_repeat_alarm_or_analysis (tests.test_ui.UITests.test_metadata_enrichment_no_repeat_alarm_or_analysis) ... ok
+test_old_result_not_new_room (tests.test_ui.UITests.test_old_result_not_new_room) ... ok
+test_preferences_saved (tests.test_ui.UITests.test_preferences_saved) ... ok
+test_two_folders_fit_without_scrolling (tests.test_ui.UITests.test_two_folders_fit_without_scrolling) ... ok
+test_unknown_not_alarm (tests.test_ui.UITests.test_unknown_not_alarm) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.413s
+
+OK

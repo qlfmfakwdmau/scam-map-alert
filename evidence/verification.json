@@ -1,0 +1,19 @@
+{
+  "normal_privilege": true,
+  "tests": 34,
+  "failures": 0,
+  "errors": 0,
+  "static_files": 14,
+  "static_findings": [],
+  "note": "Static deny-list is review assistance, not a proof that all dependencies are harmless.",
+  "live_map_replayed_to_ui": true,
+  "ui_apply_ms": 1.79,
+  "compact_default_size": [
+    480,
+    540
+  ],
+  "compact_min_width_horizontal_scroll": 0,
+  "compact_metadata_elided": true,
+  "verification_process_inet_connections": 0,
+  "gui_rss_mib": 83.1
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "package": "PySide6-Essentials",
+    "version": "6.11.1",
+    "filename": "pyside6_essentials-6.11.1-cp310-abi3-win_amd64.whl",
+    "sha256": "63311bd48e32c584599ab04b9ef7c324082374cd2c9fa533f978fb893bb47e40",
+    "url": "https://files.pythonhosted.org/packages/64/0e/b663ecc96ca57b5c91b83b6615d6b174380b0faf30338125c26e053d6aa7/pyside6_essentials-6.11.1-cp310-abi3-win_amd64.whl"
+  },
+  {
+    "package": "shiboken6",
+    "version": "6.11.1",
+    "filename": "shiboken6-6.11.1-cp310-abi3-win_amd64.whl",
+    "sha256": "c2c6863aa80ec18c0f82cea3417837b279cdc60024ac17123461dc9042577df7",
+    "url": "https://files.pythonhosted.org/packages/52/b5/3f6fb2ee65b534193fb4ef713dd619dc31dadff5d12c16979a7699ad58be/shiboken6-6.11.1-cp310-abi3-win_amd64.whl"
+  },
+  {
+    "package": "psutil",
+    "version": "7.2.2",
+    "filename": "psutil-7.2.2-cp313-cp313t-win_amd64.whl",
+    "sha256": "ab486563df44c17f5173621c7b198955bd6b613fb87c71c161f827d3fb149a9b",
+    "url": "https://files.pythonhosted.org/packages/16/ba/0756dca669f5a9300d0cbcbfae9a4c30e446dfc7440ffe43ded5724bfd93/psutil-7.2.2-cp313-cp313t-win_amd64.whl"
+  },
+  {
+    "package": "psutil",
+    "version": "7.2.2",
+    "filename": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+    "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+    "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl"
+  },
+  {
+    "package": "pydivert",
+    "version": "3.1.3",
+    "filename": "pydivert-3.1.3-py3-none-any.whl",
+    "sha256": "74ae83a5d1b4a31db8f84a55c1cf875eb4e7a0d2bc2e4730ef171819bc5e9008",
+    "url": "https://files.pythonhosted.org/packages/da/66/323e91ceb1aeef828d7b39860637c8d2723ac4020ccb6cfbc7fdfa474249/pydivert-3.1.3-py3-none-any.whl"
+  }
+]

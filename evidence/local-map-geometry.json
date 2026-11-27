@@ -1,0 +1,43 @@
+[
+  {
+    "file": "(4)Fighting Spirit 1.4.scx",
+    "status": "unknown",
+    "reason": "보호되었거나 지원하지 않는 MPQ 구조"
+  },
+  {
+    "file": "[4]투혼1.4.scx",
+    "status": "clear",
+    "reason": "미네랄 겹침이 발견되지 않았습니다.",
+    "ms": 46.05
+  },
+  {
+    "file": "투혼 5시 겹미네랄 티안나는 사기맵.scm",
+    "status": "warning",
+    "reason": "5시 174개 겹침",
+    "ms": 49.93
+  },
+  {
+    "file": "투혼 티안나는 사기맵.scm",
+    "status": "warning",
+    "reason": "5시 450개 겹침",
+    "ms": 53.62
+  },
+  {
+    "file": "투혼1p사기01(가스,미네랄수정2 앞마당 미네랄수정).scx",
+    "status": "warning",
+    "reason": "1시 90개 겹침 · 12시 29개 겹침",
+    "ms": 236.14
+  },
+  {
+    "file": "투혼1p사기01(가스,미네랄수정2).scx",
+    "status": "warning",
+    "reason": "1시 90개 겹침",
+    "ms": 232.33
+  },
+  {
+    "file": "투혼1p사기01.scx",
+    "status": "warning",
+    "reason": "1시 90개 겹침",
+    "ms": 224.72
+  }
+]

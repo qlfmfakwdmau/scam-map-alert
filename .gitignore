@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.lock
+evidence/ui-test-data/
+evidence/live-data/
+evidence/test-data/
+release/
+verification-output/

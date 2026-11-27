@@ -1,0 +1,191 @@
+{
+  "controller_admin": false,
+  "controller_inet_connections": 0,
+  "events": [
+    {
+      "elapsed": 0.001,
+      "kind": "status",
+      "state": "starting",
+      "detail": "수신부의 Windows 권한 승인을 기다립니다"
+    },
+    {
+      "elapsed": 2.747,
+      "kind": "status",
+      "state": "waiting",
+      "detail": "SC:R 실행을 기다리고 있습니다"
+    },
+    {
+      "elapsed": 2.766,
+      "kind": "leave"
+    },
+    {
+      "elapsed": 3.053,
+      "kind": "status",
+      "state": "listening",
+      "detail": "SC:R 연결됨 · 방에 입장하면 자동 검사합니다"
+    },
+    {
+      "elapsed": 3.053,
+      "kind": "metrics",
+      "packets": 0,
+      "bytes": 0,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 172,
+      "rss_bytes": 34779136
+    },
+    {
+      "elapsed": 7.914,
+      "kind": "metrics",
+      "packets": 0,
+      "bytes": 0,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 188,
+      "rss_bytes": 34885632
+    },
+    {
+      "elapsed": 12.924,
+      "kind": "metrics",
+      "packets": 24,
+      "bytes": 96,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 203,
+      "rss_bytes": 34955264
+    },
+    {
+      "elapsed": 18.14,
+      "kind": "metrics",
+      "packets": 24,
+      "bytes": 96,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 219,
+      "rss_bytes": 34959360
+    },
+    {
+      "elapsed": 23.256,
+      "kind": "metrics",
+      "packets": 24,
+      "bytes": 96,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 219,
+      "rss_bytes": 34963456
+    },
+    {
+      "elapsed": 28.273,
+      "kind": "metrics",
+      "packets": 77,
+      "bytes": 724,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 234,
+      "rss_bytes": 35041280
+    },
+    {
+      "elapsed": 33.389,
+      "kind": "metrics",
+      "packets": 3812,
+      "bytes": 806022,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 406,
+      "rss_bytes": 36438016
+    },
+    {
+      "elapsed": 38.409,
+      "kind": "metrics",
+      "packets": 3986,
+      "bytes": 1601562,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 422,
+      "rss_bytes": 37064704
+    },
+    {
+      "elapsed": 41.668,
+      "kind": "entered",
+      "room": "1"
+    },
+    {
+      "elapsed": 41.668,
+      "kind": "map",
+      "room": "1",
+      "digest": "4a7e41e5f4d1f77640d2b6bf27de0f6b",
+      "map_name": "투혼 1.3"
+    },
+    {
+      "elapsed": 43.427,
+      "kind": "metrics",
+      "packets": 6086,
+      "bytes": 3015824,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 531,
+      "rss_bytes": 37335040
+    },
+    {
+      "elapsed": 48.49,
+      "kind": "metrics",
+      "packets": 6138,
+      "bytes": 3018923,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 547,
+      "rss_bytes": 35983360
+    },
+    {
+      "elapsed": 53.505,
+      "kind": "metrics",
+      "packets": 6190,
+      "bytes": 3022022,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 578,
+      "rss_bytes": 35987456
+    },
+    {
+      "elapsed": 58.719,
+      "kind": "metrics",
+      "packets": 6260,
+      "bytes": 3025193,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 578,
+      "rss_bytes": 35987456
+    },
+    {
+      "elapsed": 63.841,
+      "kind": "metrics",
+      "packets": 6312,
+      "bytes": 3028292,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 594,
+      "rss_bytes": 35926016
+    },
+    {
+      "elapsed": 68.855,
+      "kind": "metrics",
+      "packets": 6495,
+      "bytes": 3148266,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 609,
+      "rss_bytes": 36147200
+    },
+    {
+      "elapsed": 73.97,
+      "kind": "metrics",
+      "packets": 6565,
+      "bytes": 3151437,
+      "pid": 17932,
+      "admin": true,
+      "cpu_ms": 625,
+      "rss_bytes": 36167680
+    }
+  ],
+  "receiver_stopped": true
+}
